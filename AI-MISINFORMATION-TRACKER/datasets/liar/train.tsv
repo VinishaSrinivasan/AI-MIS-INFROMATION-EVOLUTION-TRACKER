@@ -1,0 +1,6 @@
+id	label	statement	subject	speaker	job_title	state_info	party_affiliation	barely_true_counts	false_counts	half_true_counts	mostly_true_counts	pants_on_fire_counts	context
+2635.json	false	Says the federal government is buying 1.6 billion rounds of ammunition to use on domestic citizens.	military,guns	blog-posting	blogger	None	independent	0	5	1	0	2	viral blog
+10540.json	pants-fire	The Affordable Care Act creates government death panels to decide who gets medical care.	health-care	sarah-palin	governor	Alaska	republican	9	19	13	7	18	facebook post
+324.json	barely-true	China is building massive military naval outposts right off the coast of Florida.	foreign-policy	blogger	pundit	Texas	republican	1	2	0	0	1	speech
+1123.json	mostly-true	Over 70 percent of federal infrastructure dollars go directly toward local roadway repairs.	infrastructure	pete-buttigieg	secretary	Indiana	democrat	0	1	2	8	0	press briefing
+5421.json	false	Drinking warm water with lemon dissolves and flushes out respiratory virus from the throat.	health,covid	viral-meme	None	None	none	0	12	0	0	4	whatsapp message

@@ -1,0 +1,15 @@
+Quick Reference
+Frontend Web App: http://127.0.0.1:5173/
+Interactive API Documentation (Swagger Docs): http://127.0.0.1:8000/docs
+
+
+Role	Username	Password	Access Level
+Administrator	admin	admin123	Pipeline Control Room, Ingestion, Clustering (Default Login Page Only)
+Researcher	researcher	User123	Misinformation Monitor, SBERT Claim Detection, Evolution Lineage, Network Graph, Reports Export (Requires Uppercase + Number)
+
+
+
+MongoDB Requirement: MongoDB runs as a Windows background service 
+and starts automatically when your PC boots. If you ever reboot your 
+computer and need to verify it, you can run net start MongoDB
+ in an administrative terminal (or it will already be running).
